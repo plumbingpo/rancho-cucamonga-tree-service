@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ranchocucamongatreeservices.com/sitemap.xml
